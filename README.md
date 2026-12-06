@@ -61,7 +61,7 @@
 ## 兼容性与边界
 
 - **当前适配基线**：GitHub 官方 [Copilot app v1.6.2](https://github.com/github/app/releases/tag/v1.6.2)（2026-12-05 发布）。该版本修复了在工具权限设为“Ask every time”时，个人扩展、已安装插件和受信任仓库中的画布可显示在 Open Canvas 或 Customize 中的问题。本项目已覆盖主应用和独立画布页面，并补充了缺失的“Open Canvas”译文；本次仅完成静态适配检查，未在 v1.6.2 客户端内实测。
-- **词条来源与核验范围**：66 条固定界面词条参考 [Linovox/copilot-desktop-zh-cn 公共字典](https://github.com/Linovox/copilot-desktop-zh-cn/blob/main/src/dictionary.json)（其 README 声称支持 v1.6.1），属于公开参考推断；本轮另根据用户提供的截图文案补充 17 条固定 UI 词条。截图文案不代表本机运行时验证；不代表完整汉化。
+- **词条来源与核验范围**：部分固定界面词条参考 [Linovox/copilot-desktop-zh-cn 公共字典](https://github.com/Linovox/copilot-desktop-zh-cn/blob/main/src/dictionary.json)（其 README 声称支持 v1.6.1），属于公开参考推断；本轮另根据用户提供的多张截图文案补充或修订固定 UI 词条，并为重置天数、安装版本和字节计数添加动态匹配。截图文案和模式匹配不代表本机运行时验证；不代表完整汉化。
 - **适用范围**：可被 WebView2 DOM 访问的固定界面文案、属性文本和部分动态整句。
 - **不保证覆盖**：图片或图标中的文字、未收录的新文案、远程服务内容、AI 回复、用户输入，以及桌面原生层无法被注入器访问的内容。
 - **版本变化**：Copilot 更新后，页面结构、文案或调试参数可能变化；遇到漏译请附版本和脱敏复现信息，不要直接替换官方程序文件。
