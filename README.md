@@ -29,6 +29,7 @@
 ## 适配与验证
 
 以 GitHub 官方 [Copilot app v1.6.2 发布页](https://github.com/github/app/releases/tag/v1.6.2) 为版本依据。维护者在 Windows v1.6.2 中持续实际使用注入器，并依据实际界面截图补充词条；词典 JSON、代表性动态匹配和注入器语法已检查。尚未系统性审计所有页面、流程和动态状态，不承诺完整汉化。
+
 ## 这是什么
 
 给 **GitHub Copilot 桌面版**（Tauri + WebView2 架构）提供中文界面的运行时汉化。
