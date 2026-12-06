@@ -2363,7 +2363,24 @@
     "What feedback would you like to share?": "想反馈什么内容？",
     "Environment: Computer, This computer": "环境：本机，这台电脑",
     "Default, model and reasoning, Ctrl + Shift + E": "默认，模型与推理强度，Ctrl + Shift + E",
-    "Restore Getting started checklist": "恢复新手指引清单"
+    "Restore Getting started checklist": "恢复新手指引清单",
+    "For local sessions, you can choose different accounts for GitHub and Copilot in each repository's settings.": "对于本地会话，你可以在每个仓库的设置中为 GitHub 和 Copilot 选择不同的账户。",
+    "Choose whether new sessions use the latest model selected in any session or a preferred model. An organization default can override this setting for Copilot models.": "选择新会话是使用任一会话中最近选择的模型，还是使用偏好模型。对于 Copilot 模型，组织默认设置可能会覆盖此项设置。",
+    "Choose whether switches show On/Off labels, I/O symbols and whether charts use texture.": "选择开关是否显示“开启/关闭”标签或 I/O 符号，以及图表是否使用纹理。",
+    "Adjust zoom, contrast, cursor behavior, color distinctions, and motion.": "调整缩放、对比度、光标行为、颜色区分方式和动画效果。",
+    "System follows your operating system. Always disables app animations and transitions. Never ignores the system reduced-motion preference.": "“系统”跟随操作系统设置。“始终”会禁用应用动画和过渡效果。“从不”会忽略系统的减少动态效果偏好设置。",
+    "Always": "始终",
+    "Wait for checkout on new sessions": "等待新会话完成工作区检出",
+    "Hold a new session's first turn until its worktree is checked out, so repository configuration, hooks, extensions, canvases, and language-server configuration are available. Setup scripts still run asynchronously. This can be slow on large repositories.": "在工作区检出完成前暂停新会话的首轮运行，以便加载仓库配置、钩子、扩展、画布和语言服务器配置。设置脚本仍会异步运行。大型仓库可能需要较长时间。",
+    "Use /remote to toggle per session.": "使用 /remote 切换每个会话的远程控制状态。",
+    "This setting and /remote can't change Remote control for sessions running in a remote environment.": "对于在远程环境中运行的会话，此设置和 /remote 命令都无法更改其远程控制状态。",
+    "Connect and manage environments for agent sessions.": "连接并管理智能体会话的运行环境。",
+    "Agent assessment override": "智能体评估覆盖",
+    "Generate and update agent assessments for this repository. Uses your global preference until you change this toggle, then keeps this repository's choice.": "为此仓库生成和更新智能体评估。更改此开关前沿用全局偏好；更改后则保留此仓库的设置。",
+    "Use one windowed Live editor with preview-first loading for a responsive Markdown file editing experience. Reopen the file after changing this setting.": "使用单窗口实时编辑器，并优先加载预览，提供流畅的 Markdown 文件编辑体验。更改此设置后，请重新打开文件。",
+    "Draw menus, popovers, dialogs, toasts and the composer with a thin solid edge and layered shadows. In GitHub Dark, also make them lighter than the page so they sit above it. GitHub Light, Dark and Dark dimmed only.": "为菜单、弹出层、对话框、提示消息和输入框添加细实边框与层叠阴影。在 GitHub Dark 主题中，还会让它们比页面更亮、更突出。仅适用于 GitHub Light、Dark 和 Dark dimmed 主题。",
+    "Write in a one-line box with the session's settings in a row below it, and edit a sent prompt in place where it was sent. Long prompts fold to their first lines.": "在单行输入框中撰写消息，并在下方一行显示会话设置；发送后可在原位置编辑提示。较长的提示会折叠，仅显示开头几行。",
+    "Ask agents for revision-aware PR confidence assessments and render them visually. Turn off to restore ordinary Markdown and PR instructions.": "让智能体根据当前修订版本评估 PR 置信度，并以可视化方式呈现。关闭后将恢复普通 Markdown 和 PR 指令。"
   },
   "contextualTexts": {
     "None": {
