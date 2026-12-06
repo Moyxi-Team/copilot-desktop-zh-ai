@@ -1,9 +1,34 @@
-# GitHub Copilot 桌面端中文汉化（copilot-desktop-zh）
+# GitHub Copilot 桌面端简体中文汉化
 
-> 非官方汉化补丁 · 运行时注入 · 不动应用本体 · 升级不失效
+> 非官方社区汉化 · Windows · WebView2 本机注入 · 不修改 Copilot 程序文件
 
-如果你在 Windows 上使用 GitHub Copilot 桌面版，希望把固定界面文案切换为中文，同时保留官方应用本体和用户内容不变，这个项目提供了一套可审阅、可扩展、可回滚的本地运行时汉化方案。
+为希望以简体中文使用 GitHub Copilot 桌面版的 Windows 用户，将可访问的固定界面文案翻译为中文；不会翻译或上传聊天内容、代码和用户输入。
 
+如果项目对你有帮助，欢迎点右上角 **Star**，让更多需要中文界面的用户发现它。感谢支持！
+
+## 快速开始
+
+**准备：** 已安装 Windows 版 GitHub Copilot 桌面应用，以及 Node.js 18 或更高版本。Copilot 应从 GitHub 官方渠道单独安装；本项目不包含或分发官方 `github.exe`。
+
+1. 从 [GitHub Releases](https://github.com/Moyxi-Team/copilot-desktop-zh-ai/releases) 下载源码 ZIP/TAR；如果目标版本尚无 Release，也可在仓库页面使用 **Code → Download ZIP**。
+2. 解压后，将整个项目文件夹放到 `github.exe` 所在目录下，并命名为 `GitHub Copilot 中文运行版`，以确保启动器中的 `..\github.exe` 路径有效。
+3. 运行 `启动 GitHub Copilot 中文版.vbs`；需要排查时运行 `启动 GitHub Copilot 中文版.cmd` 查看日志。
+
+> 必须通过中文启动器打开 Copilot 才会加载翻译。关闭启动器将停止实时注入。
+
+## 功能与兼容摘要
+
+| 项目 | 说明 |
+|---|---|
+| 适配基线 | Windows 版 GitHub Copilot 桌面应用 v1.6.2（官方发布于 2026-12-05） |
+| 翻译范围 | WebView2 可访问的固定界面文本、常见属性（如 `placeholder`、`aria-label`）和已收录的动态模式 |
+| 使用体验 | 词典修改后自动重新读取并应用；不修改 Copilot 应用文件 |
+| 内容边界 | 跳过 AI 回复、代码块、会话标题、用户名和用户输入；图片文字、远程内容及桌面原生层可能仍为英文 |
+| 回退 | 停止中文启动器后，使用官方 Copilot 启动方式即可恢复原状 |
+
+## 适配与验证
+
+以 GitHub 官方 [Copilot app v1.6.2 发布页](https://github.com/github/app/releases/tag/v1.6.2) 为版本依据。维护者在 Windows v1.6.2 中持续实际使用注入器，并依据实际界面截图补充词条；词典 JSON、代表性动态匹配和注入器语法已检查。尚未系统性审计所有页面、流程和动态状态，不承诺完整汉化。
 ## 这是什么
 
 给 **GitHub Copilot 桌面版**（Tauri + WebView2 架构）提供中文界面的运行时汉化。
@@ -36,21 +61,6 @@
 4. 修改 `dictionary.json` 中的测试译文，等待约 3 秒后观察页面是否重新应用。
 
 如果提交效果截图，请使用脱敏后的前后对比图，并在图片旁注明 Copilot 版本、Windows/WebView2 环境和验证日期；不要包含账号、仓库私密信息、令牌或本地敏感路径。
-
-## 环境要求
-
-- Windows + GitHub Copilot 桌面版（维护者在 Windows v1.6.2 中持续实际使用本注入器）；
-- **Node.js**（>= 18，用于运行注入器）：https://nodejs.org
-- **GitHub CLI**（`gh`，可选，用于同步上游词典）：https://cli.github.com
-
-## 快速开始
-
-1. 安装 [Node.js 18 或更高版本](https://nodejs.org/)；
-2. 将本文件夹放在 `github.exe` 所在目录的子目录中（例如 `<安装目录>\GitHub Copilot 中文运行版`），确保启动器中的 `..\github.exe` 路径有效；
-3. 双击 **`启动 GitHub Copilot 中文版.vbs`** 启动中文版；需要查看日志时运行 **`启动 GitHub Copilot 中文版.cmd`**；
-4. 等待 Copilot 页面加载，注入器会持续应用汉化；关闭启动器窗口将停止实时汉化。
-
-> ⚠️ **注意**：必须用这个启动器打开应用才会显示中文；直接点击官方图标启动时仍是英文。
 
 ## 安装与卸载
 
@@ -130,10 +140,9 @@
 
 ## 版本与更新
 
-本项目目前以 `main` 分支和 Git 提交记录发布，没有伪造的版本号或发布徽章。每次更新主要包括新增词典规则、兼容性修复和文档调整；使用前请查看 [提交记录](https://github.com/Moyxi/copilot-desktop-zh-ai/commits/main) 和本文档中的兼容性说明。
+版本化源码包可从 [GitHub Releases](https://github.com/Moyxi-Team/copilot-desktop-zh-ai/releases) 查看和下载；GitHub 自动生成的 ZIP/TAR 是源码归档，不包含 GitHub Copilot 官方 `github.exe`。未列出的开发变更请查看 [main 提交记录](https://github.com/Moyxi-Team/copilot-desktop-zh-ai/commits/main) 和本文档中的兼容性说明。
 
-Copilot 升级后建议重新验证：启动器、WebView2 调试端口、固定界面文案和动态弹窗。如果发现回归，请在 Issue 中提供可复现步骤和脱敏日志。
-
+Copilot 升级后建议重新检查启动器、WebView2 调试端口、固定界面文案和动态弹窗。发现回归时，欢迎提交 Issue 并附上复现步骤和脱敏日志。
 ## 文件结构
 
 ```
