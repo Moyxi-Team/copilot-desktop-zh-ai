@@ -2388,7 +2388,12 @@
     "Instructions this project follows in every task. Changes apply after current work finishes.": "此项目在每项任务中遵循的指令。更改将在当前工作完成后生效。",
     "e.g., Focus on the github-app repository. Open draft pull requests. Summarize your work in bullet points.": "例如：专注于 github-app 仓库。创建草稿拉取请求。使用项目符号总结工作。",
     "Preferences this project remembers across tasks. The project also updates this as you work together.": "此项目会在不同任务间记住的偏好设置。项目也会在协作过程中根据你的工作方式更新这些偏好设置。",
-    "No preferences saved yet. Add some here, or tell this project how you like to work and it will remember.": "尚未保存偏好设置。你可以在此添加偏好，也可以告诉项目你喜欢的工作方式，项目会记住这些偏好。"
+    "No preferences saved yet. Add some here, or tell this project how you like to work and it will remember.": "尚未保存偏好设置。你可以在此添加偏好，也可以告诉项目你喜欢的工作方式，项目会记住这些偏好。",
+    "Show this repository and its sessions in the sidebar.": "在侧边栏中显示此仓库及其会话。",
+    "Index for semantic search": "建立语义搜索索引",
+    "Current and future configuration, hooks, and extensions can run code without review in every environment.": "当前及未来的配置、钩子和扩展都可以在所有环境中未经审核地运行代码。",
+    "No configuration file": "未找到配置文件",
+    "List ignored files in the repo’s root .worktreeinclude to copy them into new worktrees.": "在仓库根目录的 .worktreeinclude 文件中列出要复制到新工作树的忽略文件。"
   },
   "contextualTexts": {
     "None": {
